@@ -1,0 +1,8 @@
+Library/
+Temp/
+obj/
+Build/
+*.unitypackage
+*.csproj
+*.sln
+UserSettings/
